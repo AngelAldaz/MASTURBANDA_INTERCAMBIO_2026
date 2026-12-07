@@ -28,6 +28,8 @@ function openLetter(card, button) {
   document.documentElement.classList.add("letter-open");
   dialog.scrollTop = 0;
   const to = dialog.getBoundingClientRect();
+  // La apertura se centra en la ventana visible, no en toda la lista de regalos.
+  sheet.style.transformOrigin = `center ${dialog.clientHeight / 2}px`;
   if (!motionPaused) {
     const x = from.left + from.width / 2 - (to.left + to.width / 2);
     const y = from.top + from.height / 2 - (to.top + to.height / 2);
@@ -39,6 +41,11 @@ function openLetter(card, button) {
     const cover = document.createElement("div");
     cover.className = "letter-cover";
     cover.setAttribute("aria-hidden", "true");
+    const sheetStyle = getComputedStyle(sheet);
+    const visibleHeight = dialog.clientHeight -
+      parseFloat(sheetStyle.borderTopWidth) - parseFloat(sheetStyle.borderBottomWidth);
+    cover.style.height = `${Math.max(0, visibleHeight)}px`;
+    cover.style.bottom = "auto";
     cover.innerHTML = `<span>Para mi<br>amigo secreto</span>
       <span class="christmas-stamp">
         <svg viewBox="0 0 100 126" aria-hidden="true">
