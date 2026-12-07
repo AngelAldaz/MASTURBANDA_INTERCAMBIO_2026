@@ -4,6 +4,15 @@ Fecha del traspaso: 7 de diciembre de 2026.
 
 ## Actualización de la versión de amigos — 7 de diciembre de 2026
 
+### Estado posterior: primeras cartas
+- Andy y Jhose tienen cuatro opciones cada uno, con los enlaces cortos asignados por el usuario.
+- Nombres, características y ocho fotos incorporados desde `Productos_Jhose_y_Andy.docx`. Procedencia y limitaciones registradas en `assets/regalos/SOURCES.md`.
+- Las fotos ilustrativas están identificadas como tales; no se presentan como comprobaciones de los productos exactos.
+- El aviso «Mucho pinche alboroto. ¿Y las demás cartitas?» permanece visible aunque haya participantes.
+- Saludo y cubierta: amigo secreto. Despedida: «Con cariño».
+- Portada: MASTURBANDA en una línea, (y novios) debajo, «Intercambio 2026». Pie solo con corazón.
+- La primera personalización se publicó en el commit `876a590`; estas cartas y ajustes posteriores aún son locales.
+
 - Identidad confirmada: **MASTURBANDA (y novios)**. El usuario autorizó humor vulgar y pidió conservar la estética.
 - Se personalizaron portada, buzón, saludos de las futuras cartas y pie con albures navideños.
 - Por petición expresa se eliminaron todos los artículos de participantes familiares de `index.html`, incluidas listas, enlaces y presupuestos. El buzón está vacío; no hay participantes ficticios.

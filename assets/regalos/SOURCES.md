@@ -1,5 +1,24 @@
 # Imágenes de referencia
 
+## Andy y Jhose — documento aportado el 7 de diciembre de 2026
+
+Fuente: `Productos_Jhose_y_Andy.docx`, entregado por el usuario desde Descargas.
+Ocho JPG de 600 × 600 px extraídos de `word/media/` sin modificar ni recortar.
+Los nombres y características proceden del documento; los precios, de los mensajes del usuario.
+No se verificaron precio actual, disponibilidad ni correspondencia exacta de las imágenes en Mercado Libre (acceso bloqueado).
+Se conservaron las aclaraciones del documento en las cartas. Las tiendas originales de las fotos no se especifican.
+
+| Archivo local | Imagen en DOCX | Producto y enlace del documento | Tipo de referencia indicado |
+| --- | --- | --- | --- |
+| `jhose-zapatera.jpg` | image1.jpg | [Zapatera de bambú de 6 niveles, 20 pares, 70 cm](https://www.mercadolibre.com.mx/p/MLM62595278?pdp_filters=item_id%3AMLM4431319566) | Ilustrativa; modelo exacto sin verificar |
+| `jhose-rizador-bomidi.jpg` | image2.jpg | [Rizador Bomidi HC02, cerámica, rosa, temperatura ajustable](https://www.mercadolibre.com.mx/p/MLM46937226?pdp_filters=item_id%3AMLM4592114466) | Foto del modelo en otra tienda |
+| `jhose-bolso-tote.jpg` | image3.jpg | [Bolso tote, gran capacidad, laptop de 13.3 pulgadas](https://articulo.mercadolibre.com.mx/MLM-6067810880-bolso-tote-dama-gran-capacidad-elegante-laptop-133-diario-_JM) | Ilustrativa; modelo exacto sin verificar |
+| `jhose-alhajero.jpg` | image4.jpg | [Alhajero rosa con cerradura](https://www.mercadolibre.com.mx/p/MLM29611576?pdp_filters=item_id%3AMLM2380723419) | Ilustrativa; modelo exacto sin verificar |
+| `andy-memoria-usb.jpg` | image5.jpg | [Memoria Steren 64 GB USB-C/USB-A MFD-064/DUAL](https://www.mercadolibre.com.mx/p/MLM19712555?pdp_filters=item_id%3AMLM1850664722) | Foto del modelo en otra tienda |
+| `andy-cargador-pilas.jpg` | image6.jpg | [Cargador Steren AA/AAA con cuatro baterías de 1300 mAh](https://www.mercadolibre.com.mx/p/MLM11908420?pdp_filters=item_id%3AMLM2588118976) | Foto del modelo en otra tienda |
+| `andy-power-bank.jpg` | image7.jpg | [Mini Power Bank negro, 4000 mAh, PD 20 W, USB-C](https://www.mercadolibre.com.mx/p/MLM53586601?pdp_filters=item_id%3AMLM3901921548) | Foto del modelo en otra tienda |
+| `andy-cable-ethernet.jpg` | image8.jpg | [Cable Ethernet RJ45 CAT 8 rojo de 15 metros](https://articulo.mercadolibre.com.mx/MLM-2241148425-cable-rojo-rj45-ethernet-cat-8-categoria-8-15-metros-_JM) | Ilustrativa; modelo exacto sin verificar |
+
 ## google-play-fisica-oxxo.png
 - Fuente oficial: https://www.oxxo.com/tarjetas-de-regalo/tarjeta-google-play
 - Imagen: https://oxxo-com.s3.amazonaws.com/media-library/51e9399b4c62c72baf483bb5eb54f0c1.png

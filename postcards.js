@@ -39,7 +39,7 @@ function openLetter(card, button) {
     const cover = document.createElement("div");
     cover.className = "letter-cover";
     cover.setAttribute("aria-hidden", "true");
-    cover.innerHTML = `<span>Para mi<br>cómplice navideño</span>
+    cover.innerHTML = `<span>Para mi<br>amigo secreto</span>
       <span class="christmas-stamp">
         <svg viewBox="0 0 100 126" aria-hidden="true">
           <rect x="5" y="5" width="90" height="116" rx="2" fill="#377a78"/>

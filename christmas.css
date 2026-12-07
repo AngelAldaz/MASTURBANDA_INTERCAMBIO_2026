@@ -177,7 +177,7 @@ h2 { font-weight: 400; font-size: 43px; letter-spacing: 0; }
 .empty-mailbox h3 { font-family: var(--display); color: #a4423b; font-size: clamp(28px, 4vw, 40px); font-weight: 400; line-height: 1.12; margin: 0 0 18px; }
 .empty-mailbox p { margin: 0 auto; max-width: 52ch; color: #48635d; font-size: 15px; line-height: 1.6; }
 .empty-postmark { display: inline-block; color: #48635d; font-size: 11px; margin-top: 24px; }
-.people-grid:has(.person-card) + .empty-mailbox { display: none; }
+.people-grid:has(.person-card) + .empty-mailbox { margin-top: 36px; }
 .scroll-invitation:focus-visible { outline: 3px solid #f4cc78; outline-offset: 4px; border-radius: 6px; }
 ::selection { color: #163f48; background: #f4cc78; }
 @media (max-width: 700px) {
