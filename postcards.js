@@ -39,7 +39,7 @@ function openLetter(card, button) {
     const cover = document.createElement("div");
     cover.className = "letter-cover";
     cover.setAttribute("aria-hidden", "true");
-    cover.innerHTML = `<span>Para mi<br>amigo secreto</span>
+    cover.innerHTML = `<span>Para mi<br>cómplice navideño</span>
       <span class="christmas-stamp">
         <svg viewBox="0 0 100 126" aria-hidden="true">
           <rect x="5" y="5" width="90" height="116" rx="2" fill="#377a78"/>
@@ -108,12 +108,12 @@ if (typeof dialog.showModal === "function") {
     stamp.setAttribute("aria-hidden", "true");
     stamp.innerHTML = '<svg class="icon brand-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 10h18v4H3zM5 14v7h14v-7M12 10v11M12 10H8a3 3 0 1 1 3-3l1 3Zm0 0h4a3 3 0 1 0-3-3l-1 3Z"/></svg>';
     const stampText = document.createElement("span");
-    stampText.textContent = "POLO NORTE";
+    stampText.textContent = "LA BANDA";
     stamp.append(stampText);
     top.append(destination, stamp);
     const greeting = document.createElement("span");
     greeting.className = "postcard-greeting";
-    greeting.textContent = "Querido amigo secreto…";
+    greeting.textContent = "Aquí van mis deseos…";
     const sender = document.createElement("span");
     sender.className = "postcard-sender";
     const from = document.createElement("span");

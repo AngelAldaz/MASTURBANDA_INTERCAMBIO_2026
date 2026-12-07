@@ -1,7 +1,7 @@
 # Cartas para el amigo secreto
 
 ## Dirección
-Postales navideñas de cada participante, abiertas como cartas mediante un diálogo nativo. Rediseño solicitado: Navidad caricaturesca y nostálgica, menos texto, nieve, árbol y luces visiblemente animados. La base contiene 13 participantes familiares reales; la copia para amigos hereda temporalmente ese contenido.
+Postales navideñas de cada participante, abiertas como cartas mediante un diálogo nativo. Navidad caricaturesca y nostálgica, nieve, árbol y luces visiblemente animados. Personalizada para MASTURBANDA (y novios): título grande, albures y humor irreverente. Buzón vacío ilustrado hasta recibir participantes; desaparece cuando se añaden artículos de personas al HTML.
 
 ## Sistema visual
 - Fondo: `#163f48`; tinta: `#24484a`; papel: `#fff3d9`.

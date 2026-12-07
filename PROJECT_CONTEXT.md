@@ -2,6 +2,15 @@
 
 Fecha del traspaso: 7 de diciembre de 2026.
 
+## Actualización de la versión de amigos — 7 de diciembre de 2026
+
+- Identidad confirmada: **MASTURBANDA (y novios)**. El usuario autorizó humor vulgar y pidió conservar la estética.
+- Se personalizaron portada, buzón, saludos de las futuras cartas y pie con albures navideños.
+- Por petición expresa se eliminaron todos los artículos de participantes familiares de `index.html`, incluidas listas, enlaces y presupuestos. El buzón está vacío; no hay participantes ficticios.
+- Las imágenes heredadas siguen archivadas en assets, sin mostrarse. La documentación familiar de abajo es histórica, no el contenido vigente del HTML.
+- Participantes nuevos, deseos, presupuesto, fecha y lugar siguen pendientes.
+- Cambios locales; publicar solo cuando el usuario lo solicite.
+
 Este documento resume requisitos, decisiones confirmadas, funcionamiento, contenido y pendientes del chat de desarrollo. Es contexto de trabajo, no una transcripción. La implementación y los datos de `index.html` son la fuente vigente de los detalles.
 
 ## 1. Objetivo y variantes
