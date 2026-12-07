@@ -1,0 +1,176 @@
+@font-face {
+  font-family: "Lilita";
+  src: url("assets/fonts/lilita.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+:root {
+  --pine: #163f48;
+  --pine-dark: #143b42;
+  --paper: #fff3d9;
+  --pink: #f4cc78;
+  --ink: #24484a;
+  --display: "Lilita", "Bricolage", sans-serif;
+}
+body { background: #163f48; }
+.page { max-width: 1240px; position: relative; z-index: 1; }
+.snowfall { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 3; }
+.site-header { min-height: 115px; border: 0; padding-top: 25px; }
+.brand { font-weight: 400; letter-spacing: .01em; }
+.brand-icon { color: #f2c56c; }
+.brand-year { font-family: "Bricolage", sans-serif; }
+.motion-toggle { min-height: 44px; background: transparent; color: #fff3d9; font: inherit; font-size: 12px; padding: 8px 12px; border: 1px solid #83a49c; border-radius: 20px; cursor: pointer; }
+.motion-toggle:focus-visible { outline: 3px solid #f4cc78; outline-offset: 4px; }
+.light-string { position: fixed; z-index: 4; inset: 0 0 auto; height: 76px; display: flex; justify-content: space-around; border-top: 3px solid #102a30; pointer-events: none; overflow: hidden; }
+.light-string span { width: 14px; height: 25px; background: currentColor; border-radius: 5px 5px 60% 60%; margin-top: 8px; position: relative; transform: rotate(-12deg); animation: bulb-glimmer 5.8s ease-in-out infinite; animation-delay: calc(var(--i) * -.73s); color: #ffae78; }
+.light-string span::before { content: ""; position: absolute; width: 7px; height: 9px; background: #112d30; top: -8px; left: 3px; }
+.light-string span:nth-child(3n) { transform: rotate(12deg); }
+.light-string span::after { content: ""; position: absolute; top: 5px; left: 3px; width: 3px; height: 10px; border-radius: 50%; background: #fff4d8; opacity: .85; }
+.hero { grid-template-columns: 1fr 1.12fr; gap: 20px; padding-block: 15px 36px; }
+h1 { font-size: clamp(72px, 8.8vw, 118px); font-weight: 400; line-height: .9; letter-spacing: -.025em; transform: rotate(-4deg); text-shadow: 3px 5px 0 #0e3038; }
+h1 span { color: #ef7867; display: inline-block; padding-top: 9px; }
+.hero-copy { padding-left: 30px; padding-bottom: 22px; }
+.hero-copy > p { font-size: 16px; color: #fff3d9; margin-block: 30px 23px; }
+.button { background: #f4cc78; border-radius: 28px; color: #173f43; padding-inline: 25px; border: 2px solid #173f43; box-shadow: 0 4px 0 #0e3038; }
+.button:hover { background: #ffdda0; }
+.christmas-scene { min-width: 0; }
+.tree-scene { width: 100%; height: auto; overflow: visible; display: block; }
+.tree-star { transform-box: fill-box; transform-origin: center; animation: star-dance 3s ease-in-out infinite; }
+.tree-lights circle { animation: tree-twinkle 1.8s ease-in-out infinite alternate; }
+.tree-lights circle:nth-child(2n) { animation-delay: -.8s; fill: #ffc1a6; }
+.tree-lights circle:nth-child(3n) { animation-delay: -.4s; fill: #c7f5df; }
+.gift { transform-box: fill-box; transform-origin: bottom center; animation: present-wiggle 5s ease-in-out infinite; }
+.gift-gold { animation-delay: -1.6s; }
+.gift-blue { animation-delay: -3.2s; }
+.wish-section { position: relative; padding: 35px 34px 40px; background: #e5ecda; border-radius: 28px; color: #24484a; box-shadow: 0 8px 24px #081e2220; }
+.wish-section::before { content: ""; position: absolute; top: -7px; left: 1%; width: 98%; height: 20px; border-radius: 60% 45% 50% 30%; background: #fff8e8; }
+.section-heading { margin-bottom: 6px; }
+h2 { font-weight: 400; font-size: 43px; letter-spacing: 0; }
+.section-heading p { color: #48635d; margin-top: 0; }
+.section-note { color: #48635d; font-size: 12px; }
+.draft-notice { display: block; padding: 0; margin: 0 0 25px; color: #48635d; font-size: 12px; border: 0; }
+.people-grid { gap: 25px; }
+.is-postcard { --card-accent: #fff3d9; }
+.is-postcard.tone-pink { --card-accent: #fbe4cb; }
+.is-postcard.tone-yellow { --card-accent: #f5edce; }
+.postcard-front { border: 7px solid transparent; border-radius: 5px; background: linear-gradient(var(--card-accent), var(--card-accent)) padding-box, repeating-linear-gradient(135deg, #bf514b 0 12px, #fff3d9 12px 24px, #4b8280 24px 36px, #fff3d9 36px 48px) border-box; padding: 15px 18px 0; box-shadow: 0 5px 10px #3d594520; position: relative; }
+.person-card:nth-child(3n + 1) .postcard-front { rotate: -2deg; }
+.person-card:nth-child(3n + 2) .postcard-front { rotate: 1.5deg; }
+.is-postcard { animation: postcard-float 4.8s ease-in-out infinite; }
+.is-postcard:nth-child(2n) { animation-delay: -1.6s; }
+.is-postcard:nth-child(3n) { animation-delay: -3.2s; }
+.is-postcard:hover, .is-postcard:focus-within { animation-play-state: paused; }
+.postcard-action > span { animation: letter-invitation 2s ease-in-out infinite; }
+.postcard-top { align-items: start; }
+.postcard-destination { font-size: 10px; letter-spacing: .06em; margin-top: 5px; max-width: 100px; }
+.postcard-stamp { background: #e7b96b; outline-color: #98733d; padding: 7px; rotate: 8deg; }
+.postcard-stamp .brand-icon { color: #a4483e; }
+.postcard-greeting { font-family: "Lilita", sans-serif; font-size: 26px; color: #b44b43; letter-spacing: 0; margin-block: 20px 13px; }
+.postcard-sender { gap: 3px; padding-bottom: 22px; }
+.postcard-sender strong { font-family: "Bricolage", sans-serif; font-size: 21px; }
+.postcard-action { font-size: 12px; padding-block: 9px; border-top-style: dashed; }
+.closing { padding-block: 40px 25px; }
+.closing p { font-size: 28px; font-weight: 400; }
+.closing .icon { color: #ef7867; }
+.site-footer { padding-block: 12px; }
+.letter-dialog { perspective: 1500px; }
+.letter-sheet { position: relative; background: #fff5df; border: 7px solid #c75b50; border-radius: 8px; }
+.letter-toolbar { background: #eee2c6; border-radius: 0; padding-block: 8px; }
+.letter-salutation { font-family: "Lilita", sans-serif; color: #b44b43; font-size: 42px; }
+.letter-intro h2 { font-family: "Bricolage", sans-serif; }
+.letter-signature p { color: #b44b43; font-weight: 400; }
+.letter-cover { position: absolute; inset: 0; z-index: 2; background: #f0dfb5; border: 4px solid #fff4d6; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 30px; font-family: "Lilita", sans-serif; font-size: 46px; color: #a7453e; transform-origin: center top; backface-visibility: hidden; pointer-events: none; }
+.letter-cover::before { content: ""; position: absolute; inset: 12px; border: 2px dashed #bc7161; }
+.wax-seal { display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; background: #b94b43; color: #f9d592; border: 5px double #dc7967; font-size: 38px; }
+@keyframes bulb-glimmer {
+  0%, 100% { color: #ff956c; opacity: 1; box-shadow: 0 2px 7px #fff0b9, 0 5px 19px #ff835c, 0 7px 35px #ff835c88; }
+  25% { color: #ffd77d; opacity: .65; box-shadow: 0 2px 5px #fff0b9, 0 5px 10px #ffc86b99; }
+  50% { color: #9adbaa; opacity: 1; box-shadow: 0 2px 7px #fff0b9, 0 5px 19px #88d6a4, 0 7px 35px #88d6a488; }
+  75% { color: #8fcbdc; opacity: .7; box-shadow: 0 2px 5px #fff0b9, 0 5px 14px #8fcbdcaa; }
+}
+@keyframes postcard-float {
+  0%, 100% { transform: translateY(0) rotate(-.7deg); }
+  50% { transform: translateY(-9px) rotate(.7deg); }
+}
+@keyframes letter-invitation {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(3px, -3px); }
+}
+@keyframes tree-twinkle { from { opacity: .4; } to { opacity: 1; } }
+@keyframes star-dance { 0%, 100% { transform: rotate(-8deg) scale(.96); } 50% { transform: rotate(8deg) scale(1.08); } }
+@keyframes present-wiggle { 0%, 75%, 100% { transform: rotate(0); } 80%, 90% { transform: rotate(-4deg); } 85%, 95% { transform: rotate(4deg); } }
+.motion-paused *, .motion-paused *::before, .motion-paused *::after { animation-play-state: paused !important; }
+@media (max-width: 1050px) {
+  .hero-copy { padding-left: 0; }
+  .wish-section { padding-inline: 26px; }
+}
+@media (max-width: 700px) {
+  .page { padding-inline: 18px; }
+  .site-header { min-height: 96px; padding-top: 25px; }
+  .brand { font-size: 21px; }
+  .motion-toggle { font-size: 11px; padding: 7px 10px; }
+  .hero { grid-template-columns: 1fr; gap: 0; padding-block: 15px 25px; }
+  .hero-copy { text-align: center; padding: 0; z-index: 1; }
+  h1 { font-size: clamp(69px, 17vw, 100px); line-height: .88; }
+  h1 br { display: none; }
+  h1 span { display: block; }
+  .hero-copy > p { margin: 19px auto 15px; font-size: 14px; }
+  .button { min-height: 44px; padding-block: 9px; font-size: 14px; }
+  .christmas-scene { width: min(100%, 410px); margin: 0 auto; }
+  .tree-scene { max-height: 345px; }
+  .wish-section { padding: 26px 18px; border-radius: 19px; }
+  h2 { font-size: 36px; }
+  .section-heading p { font-size: 13px; }
+  .draft-notice { margin-bottom: 21px; font-size: 11px; }
+  .people-grid { gap: 23px; }
+  .postcard-front { padding: 15px 19px 0; }
+  .postcard-greeting { font-size: 29px; }
+  .postcard-sender strong { font-size: 23px; }
+  .light-string span:nth-child(even) { display: none; }
+  .letter-salutation { font-size: 36px; }
+  .letter-intro, .letter-content .card-body { padding-inline: 20px; }
+  .letter-signature { margin-inline: 20px; }
+}
+/* El movimiento está activado por petición del proyecto.
+   El control visible permite pausar luces y cartas; la nieve permanece. */
+
+.site-header { justify-content: flex-end; min-height: 92px; }
+.motion-toggle { display: inline-flex; align-items: center; gap: 9px; padding: 7px 15px 7px 8px; border: 1px solid #f4cc7855; border-radius: 25px; color: #ffedc4; background: #10353e; font-size: 12px; box-shadow: 0 3px 10px #08282e30; transition: background .2s ease, border-color .2s ease; }
+.motion-toggle:hover { background: #20515a; border-color: #f4cc78; }
+.motion-icon { width: 30px; height: 30px; padding: 6px; color: #173f43; background: #f4cc78; border-radius: 50%; stroke-width: 2.5; }
+.play-symbol { display: none; }
+.motion-paused .play-symbol { display: block; }
+.motion-paused .pause-symbol { display: none; }
+.hero { padding-bottom: 0; }
+.scroll-invitation { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; width: fit-content; min-height: 64px; margin: 3px auto 33px; padding: 8px 20px; font-size: 14px; color: #fff0cc; text-decoration: none; }
+.scroll-invitation .icon { color: #f4cc78; animation: invite-down 2.4s ease-in-out infinite; }
+.scroll-invitation:hover { color: #f4cc78; }
+@keyframes invite-down { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+.site-footer.closing { display: flex; flex-direction: column; justify-content: center; gap: 0; border: 0; padding: 46px 0 32px; color: #fff3d9; text-align: center; }
+.site-footer.closing p { margin-top: 13px; }
+.wish-section .section-heading { margin-bottom: 25px; }
+.seal-tree { width: 42px; height: 42px; display: block; }
+.christmas-stamp { display: block; width: 112px; padding: 6px; background: #fff6dc; border: 3px dashed #c4aa79; outline: 4px dotted #fff6dc; outline-offset: 1px; transform: rotate(-9deg); box-shadow: 3px 6px 12px #7a523424; }
+.christmas-stamp svg { display: block; width: 100%; height: auto; }
+.letter-message { margin: 0 0 22px; font-size: 15px; color: var(--muted); }
+.gift-reference { margin: 22px 0 8px; text-align: center; }
+.gift-reference img { width: 150px; height: auto; margin-inline: auto; border-radius: 7px; box-shadow: 0 6px 14px #3e332625; }
+.gift-reference figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
+.gift-reference-wide img { width: min(100%, 360px); }
+.secret-friend-title { font-size: clamp(60px, 6.8vw, 92px); }
+.secret-friend-title span { max-width: 9ch; line-height: 1; }
+.letter-cover > span:first-child { text-align: center; font-size: clamp(29px, 7vw, 44px); line-height: 1.1; padding-inline: 18px; }
+@media (max-width: 700px) {
+  .secret-friend-title { font-size: clamp(54px, 13vw, 80px); }
+  .secret-friend-title span { margin-inline: auto; }
+}
+.gift-link { gap: 8px; }
+.letter-toolbar { justify-content: flex-end; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-width: 700px) {
+  .site-header { min-height: 88px; }
+  .hero { padding-bottom: 0; }
+  .hero-copy { padding-bottom: 15px; }
+  .scroll-invitation { margin-top: 0; margin-bottom: 24px; font-size: 13px; }
+  .site-footer.closing p { font-size: 25px; }
+}

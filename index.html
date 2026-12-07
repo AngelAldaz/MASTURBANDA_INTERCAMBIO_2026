@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173f35">
+    <meta name="description" content="Un lugar para encontrar los deseos de cada persona de nuestro intercambio navideño.">
+    <title>Intercambio 2026 · Hecho con cariño</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="christmas.css?v=4">
+  </head>
+  <body>
+    <canvas class="snowfall" aria-hidden="true"></canvas>
+    <a class="skip-link" href="#participantes">Saltar a los participantes</a>
+    <div class="page">
+      <header class="site-header">
+        <button class="motion-toggle" type="button" aria-pressed="false" aria-label="Pausar animaciones de luces y cartas">
+          <svg class="icon motion-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path class="pause-symbol" d="M9 6v12M15 6v12"/><path class="play-symbol" d="m9 5 10 7-10 7Z"/></svg>
+          <span class="motion-label">Pausar magia</span>
+        </button>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="page-title">
+          <div class="hero-copy">
+            <h1 id="page-title" class="secret-friend-title">Querido<br><span>amigo secreto…</span></h1>
+          </div>
+          <div class="christmas-scene" aria-label="Árbol navideño ilustrado con luces y regalos">
+            <svg class="tree-scene" viewBox="0 0 580 550" role="img" aria-labelledby="tree-title">
+              <title id="tree-title">Un árbol de Navidad como los de antes</title>
+              <defs>
+                <pattern id="window-stars" width="55" height="63" patternUnits="userSpaceOnUse"><circle cx="12" cy="20" r="2" fill="#fff3d5"/><circle cx="40" cy="48" r="1.5" fill="#fff3d5"/></pattern>
+              </defs>
+              <g class="winter-window">
+                <path d="M82 300V110a200 100 0 0 1 400 0v190Z" fill="#103d49" stroke="#649c9a" stroke-width="9"/>
+                <path d="M88 300V110a194 94 0 0 1 388 0v190Z" fill="url(#window-stars)"/>
+                <path d="m90 274 75-107 69 107 67-94 83 94 51-116 43 116v27H90Z" fill="#83b1ac"/>
+                <path d="m143 199 22-32 24 37-23-11Z m272-11 20-30 17 46-20-16Z" fill="#f5eed9"/>
+                <path d="M282 7v295M86 143h391" stroke="#649c9a" stroke-width="8"/>
+                <path d="M70 305h424" stroke="#b3ccc0" stroke-width="13" stroke-linecap="round"/>
+              </g>
+              <ellipse cx="290" cy="492" rx="242" ry="27" fill="#103d49"/>
+              <g class="tree">
+                <path d="m272 403-8 78h49l-7-78" fill="#9a553d"/>
+                <path d="M290 92c-21 49-45 70-83 104l29 3c-26 34-56 59-89 87l39 1c-25 34-58 66-100 94 34 15 64 20 95 17l-31 28c77 43 209 42 283 0l-32-29c34 2 62-4 89-17-43-29-76-62-102-93l40-1c-35-28-64-54-89-87l29-3c-37-34-62-56-78-104Z" fill="#38765a" stroke="#123f3a" stroke-width="4" stroke-linejoin="round"/>
+                <path d="M290 105c-13 42-28 63-51 87l48 8-54 77 44 8-82 101 71 5-43 39c-30-2-53-8-73-15l31-28c-28 3-61-3-85-10 39-30 65-57 90-90l-39-1c36-31 62-53 89-87l-29-3c38-34 62-55 83-91Z" fill="#649253"/>
+                <path d="M243 195q43 27 95 9M191 280q81 49 195 9M132 372q154 72 306 1" fill="none" stroke="#e9bf63" stroke-width="8" stroke-linecap="round"/>
+                <g fill="#e66a56" stroke="#a63e37" stroke-width="2">
+                  <circle cx="266" cy="231" r="12"/><circle cx="355" cy="329" r="15"/><circle cx="206" cy="380" r="14"/><circle cx="306" cy="412" r="12"/>
+                </g>
+                <g fill="#8bccc1" stroke="#2d786d" stroke-width="2"><circle cx="320" cy="252" r="13"/><circle cx="238" cy="326" r="13"/><circle cx="391" cy="391" r="11"/></g>
+                <g fill="#fff1ca"><path d="M257 227h18v5h-18zM341 326h28v6h-28zM193 377h26v6h-26zM295 408h22v5h-22z"/></g>
+                <g class="tree-lights" fill="#ffdb79">
+                  <circle cx="263" cy="177" r="5"/><circle cx="310" cy="198" r="5"/><circle cx="224" cy="270" r="6"/><circle cx="278" cy="292" r="5"/><circle cx="365" cy="278" r="5"/><circle cx="177" cy="362" r="6"/><circle cx="277" cy="366" r="6"/><circle cx="331" cy="379" r="5"/><circle cx="416" cy="367" r="6"/><circle cx="244" cy="422" r="6"/><circle cx="354" cy="427" r="5"/>
+                </g>
+                <g class="tree-star"><path d="m290 53 12 26 29 3-22 20 6 29-25-15-26 15 6-29-22-20 30-3Z" fill="#f7cc69" stroke="#c18c3f" stroke-width="3"/><path d="m290 65 1 29 23-9-23 14-1 19-4-21-23-11 24 6Z" fill="#fff0b2"/></g>
+              </g>
+              <g class="gift gift-red"><path d="M110 443h91v61h-91Z" fill="#cf514c"/><path d="M105 435h101v17H105Z" fill="#e86d5c"/><path d="M148 435h15v69h-15Z" fill="#f7d483"/><path d="M155 436c-50-12-26-46 0-6 28-42 48-10 0 6" fill="none" stroke="#f7d483" stroke-width="7" stroke-linecap="round"/></g>
+              <g class="gift gift-gold"><path d="M365 445h88v62h-88Z" fill="#e9b650"/><path d="M359 436h100v17H359Z" fill="#f7d483"/><path d="M400 436h15v71h-15Z" fill="#cd5148"/><path d="M407 436c-44-20-23-44 0-5 27-39 48-13 0 5" fill="none" stroke="#cd5148" stroke-width="7" stroke-linecap="round"/></g>
+              <g class="gift gift-blue"><path d="M227 474h81v46h-81Z" fill="#83bcb3"/><path d="M222 467h91v14h-91Z" fill="#b5d4bc"/><path d="M262 467h12v53h-12Z" fill="#f8eed3"/><path d="M267 467c-35-12-20-33 0-5 20-29 35-10 0 5" fill="none" stroke="#f8eed3" stroke-width="6"/></g>
+            </svg>
+          </div>
+        </section>
+
+        <a class="scroll-invitation" href="#participantes">
+          <span>Por aquí están las cartitas</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </a>
+        <section class="wish-section" id="participantes" aria-labelledby="participants-title">
+          <div class="section-heading">
+            <div>
+              <h2 id="participants-title">Las cartitas</h2>
+              <p>Toca una para abrirla.</p>
+            </div>
+          </div>
+
+          <div class="people-grid">
+            <!-- TARJETA BASE: duplica un article por participante y cambia su id.
+              Foto: sustituye .avatar por <img class="avatar" src="assets/personas/nombre.jpg" alt="" width="56" height="56" loading="lazy">.
+              Regalos: sustituye los li de .wishlist por las preferencias reales.
+              Enlaces: dentro de cada li puedes añadir
+              <a class="gift-link" href="https://tienda.example/producto" target="_blank" rel="noopener noreferrer">Ver referencia (abre otra pestaña) ↗</a>.
+              Foto del regalo: <img class="gift-photo" src="assets/regalos/regalo.jpg" alt="Descripción del regalo" width="640" height="480" loading="lazy">.
+            -->
+            <article class="person-card" id="persona-1" aria-labelledby="nombre-1">
+              <header class="person-header">
+                <span class="avatar" aria-hidden="true">S</span>
+                <div><p class="card-label">Una sorpresa para</p><h3 id="nombre-1">Silvano</h3></div>
+              </header>
+              <div class="card-body">
+                <p class="letter-message">Este año te la pongo fácil: mi regalo cabe en un sobre, ¡pero viene con muchas posibilidades!</p>
+                <h4>Mi deseo esta Navidad</h4>
+                <ul class="wishlist"><li>Una tarjeta física Google Play de $500 MXN<span>Un poquito de saldo para darme un gusto en la Play Store. La puedes conseguir en OXXO.</span></li></ul>
+                <figure class="gift-reference">
+                  <img src="assets/regalos/google-play-fisica-oxxo.png" alt="Presentación física de la tarjeta Google Play en OXXO; la imagen muestra $100, el regalo solicitado es de $500 MXN" width="600" height="877" loading="lazy">
+                  <figcaption>Así luce la tarjeta física. Mi deseo es de <strong>$500 MXN</strong>.</figcaption>
+                </figure>
+                <div class="person-note"><p>Gracias, Santa. ¡Con eso ya me sacas una sonrisa esta Navidad!</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Google Play · $500 MXN</footer>
+            </article>
+            <article class="person-card tone-pink" id="persona-2" aria-labelledby="nombre-2">
+              <header class="person-header"><span class="avatar" aria-hidden="true">C</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-2">Cecilia</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Este año me gustaría un regalo lleno de ternura: ¡una muñeca Reborn para consentir y arropar!</p>
+                <h4>Mi deseo esta Navidad</h4>
+                <ul class="wishlist"><li>Una muñeca Reborn<span>Presupuesto: <strong>$500 pesos</strong>.</span><span>Como la de la referencia: articulada, de 28 cm, con su ropita y una mantita rosa.</span></li></ul>
+                <figure class="gift-reference gift-reference-wide">
+                  <img src="assets/regalos/cecilia-reborn.webp" alt="Muñeca Reborn con gorrito, ropita y manta rosa, referencia de Cecilia" width="1088" height="952" loading="lazy">
+                </figure>
+                <a class="gift-link" href="https://www.mercadolibre.com.mx/muneca-reborn-articulada-generica-28-cm-con-ropa-y-manta/p/MLM2133857054?pdp_filters=item_id%3AMLM5800174720" target="_blank" rel="noopener noreferrer">Ver mi referencia <span aria-hidden="true">↗</span><span class="sr-only"> en Mercado Libre (abre otra pestaña)</span></a>
+                <div class="person-note"><p>Gracias, Santa. ¡Ya le tengo un lugarcito especial!</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Muñeca Reborn · Presupuesto $500 MXN</footer>
+            </article>
+            <article class="person-card tone-yellow" id="persona-3" aria-labelledby="nombre-3">
+              <header class="person-header"><span class="avatar" aria-hidden="true">S</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-3">Silvana</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Este año me encantaría encontrar un par de libros bajo el árbol. ¡Ya les tengo un lugar reservado!</p>
+                <h4>Mi deseo esta Navidad</h4>
+                <ul class="wishlist"><li>El dúo de Haunting Adeline<span>Los dos libros de la publicación que dejo como referencia.</span></li></ul>
+                <a class="gift-link" href="https://www.mercadolibre.com.mx/haunting-adeline-nunca-te-dejare--te-encontrare-haunting-ad/up/MLMU5549013451?pdp_filters=item_id%3AMLM6429129448" target="_blank" rel="noopener noreferrer">Ver el dúo que quiero <span aria-hidden="true">↗</span><span class="sr-only"> en Mercado Libre (abre otra pestaña)</span></a>
+                <div class="person-note">
+                  <h4>Yo pongo la diferencia</h4>
+                  <p>El dúo me sale en <strong>$649</strong>. El regalo sigue siendo de <strong>$500</strong>; yo pongo los <strong>$149 restantes</strong>.</p>
+                </div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Regalo $500 MXN · Silvana aporta la diferencia</footer>
+            </article>
+            <article class="person-card tone-yellow" id="persona-4" aria-labelledby="nombre-4">
+              <header class="person-header"><span class="avatar" aria-hidden="true">M</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-4">Mariana</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Este año quiero un poquito de apapacho: algo para peinarme bonito y un toque de color en los labios.</p>
+                <h4>Mi lista para Santa</h4>
+                <ul class="wishlist">
+                  <li>Cepillo secador de cabello 5 en 1 — Oro blanco
+                    <span>Multiestilizador de aire caliente de 1000 W, con 5 accesorios, iones negativos y 3 velocidades. Para secar, rizar, alisar y dar volumen.</span>
+                    <span>Precio de referencia: <strong>$370 pesos</strong>.</span>
+                    <a class="gift-link" href="https://www.amazon.com.mx/dp/B0HB5D4R1T" target="_blank" rel="noopener noreferrer">Ver cepillo en Amazon <span aria-hidden="true">↗</span><span class="sr-only"> (abre otra pestaña)</span></a>
+                  </li>
+                  <li>BISSÚ Cosméticos · Bálsamo Labial
+                    <span>Tono <strong>04 Mermelada de Zarzamora</strong>. Adicionado con péptidos, presentación de 15 g.</span>
+                    <img class="gift-photo" src="assets/regalos/mariana-bissu-balsamo-zarzamora.webp" alt="Bálsamo labial BISSÚ 04 Mermelada de Zarzamora" width="700" height="700" loading="lazy">
+                  </li>
+                  <li>BISSÚ Cosméticos · Tinta para Labios
+                    <span>Tono <strong>04 Grosella</strong>, en formato de plumón.</span>
+                    <img class="gift-photo" src="assets/regalos/mariana-bissu-tinta-grosella.webp" alt="Tinta para labios BISSÚ 04 Grosella y muestra del color" width="500" height="405" loading="lazy">
+                  </li>
+                </ul>
+                <div class="person-note"><h4>Los tonos sí importan</h4><p>Mermelada de Zarzamora para el bálsamo y Grosella para la tinta. Presupuesto del intercambio: <strong>$500 pesos</strong>.</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Presupuesto $500 MXN</footer>
+            </article>
+            <article class="person-card" id="persona-5" aria-labelledby="nombre-5">
+              <header class="person-header"><span class="avatar" aria-hidden="true">R</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-5">Renato</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Santa, esta Navidad quiero construir cosas increíbles y vivir aventuras de superhéroes. ¡Que no falten las ganas de jugar!</p>
+                <h4>Mis ideas de regalo</h4>
+                <ul class="wishlist">
+                  <li>MEGA BLOKS First Builders · Big Building Bag
+                    <span>Bolsa azul de <strong>80 bloques grandes de colores</strong>, como la de la referencia.</span>
+                    <img class="gift-photo" src="assets/regalos/renato-bloques.jpg" alt="Referencia de bloques grandes de construcción de colores para Renato" width="1600" height="1600" loading="lazy">
+                  </li>
+                  <li>Figuras de Spidey y sus sorprendentes amigos
+                    <span>Como los personajes de la referencia: <strong>Spidey, Miles Morales y Ghost-Spider (Gwen)</strong>, con su estilo infantil de la serie.</span>
+                    <img class="gift-photo" src="assets/regalos/renato-spidey.jpg" alt="Spidey, Miles Morales y Ghost-Spider, referencia del estilo de las figuras" width="736" height="705" loading="lazy">
+                  </li>
+                </ul>
+                <div class="person-note"><p>Presupuesto del intercambio: <strong>$500 pesos</strong>. ¡Gracias por hacer esta Navidad más divertida!</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Presupuesto $500 MXN</footer>
+            </article>
+            <article class="person-card tone-pink" id="persona-6" aria-labelledby="nombre-6">
+              <header class="person-header"><span class="avatar" aria-hidden="true">A</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-6">Alexander / Tuny</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Santa, este año el consentido también va a ser mi Gol. ¡Le vendría bien este detallito!</p>
+                <h4>Mi deseo esta Navidad</h4>
+                <ul class="wishlist"><li>Bota aguas para Volkswagen Gol
+                  <span>Juego de <strong>4 piezas con adhesivo</strong>, como el de la publicación.</span>
+                </li></ul>
+                <a class="gift-link" href="https://www.mercadolibre.com.mx/bota-aguas-para-volkswagen-gol-4-piezas-con-adhesivo/up/MLMU6053076998?pdp_filters=item_id%3AMLM3856657589" target="_blank" rel="noopener noreferrer">Ver los bota aguas <span aria-hidden="true">↗</span><span class="sr-only"> en Mercado Libre (abre otra pestaña)</span></a>
+                <div class="person-note"><p>Que sean para <strong>Volkswagen Gol</strong>. Presupuesto del intercambio: <strong>$500 pesos</strong>.</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Presupuesto $500 MXN</footer>
+            </article>
+            <article class="person-card" id="persona-7" aria-labelledby="nombre-7">
+              <header class="person-header"><span class="avatar" aria-hidden="true">Y</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-7">Yolanda</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Santa, te dejo unas ideas para darle un toque bonito a mis salidas de fin de semana. ¡Un detalle para estrenar con cariño!</p>
+                <h4>Mi lista de deseos</h4>
+                <ul class="wishlist">
+                  <li>Tarjeta de regalo de H&amp;M<span>Para elegir algo que me encante.</span></li>
+                  <li>Un cinturón azul marino<span>Ese es el color que me gustaría.</span></li>
+                  <li>Una bolsa casual negra o azul marino<span>De tamaño <strong>mediano a chico</strong>, para usar los fines de semana.</span></li>
+                </ul>
+                <div class="person-note"><p>Presupuesto del intercambio: <strong>$500 pesos</strong>. ¡Gracias, Santa!</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Presupuesto $500 MXN</footer>
+            </article>
+            <article class="person-card tone-pink" id="persona-8" aria-labelledby="nombre-8">
+              <header class="person-header"><span class="avatar" aria-hidden="true">D</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-8">Dani</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Santa, te dejo unas ideas para consentirme: un toque de color, un aroma bonito y algo cómodo. ¡Y unos dulces nunca están de más!</p>
+                <h4>Mi lista de deseos</h4>
+                <ul class="wishlist">
+                  <li>Clinique Almost Lipstick · Black Honey
+                    <span>El tono <strong>oscuro, Black Honey</strong>, en presentación de 1.9 g. También se puede conseguir en Sephora o Chapur.</span>
+                    <img class="gift-photo" src="assets/regalos/dani-referencia-2.png" alt="Labial Clinique Almost Lipstick en el tono oscuro Black Honey" width="405" height="548" loading="lazy">
+                    <a class="gift-link" href="https://www.mercadolibre.com.mx/balsamo-labial-clinique-almost-lipstick-black-honey-19g-efecto-camaleonico-cremoso-y-brillante/p/MLM20651794?pdp_filters=item_id%3AMLM3374335244" target="_blank" rel="noopener noreferrer">Ver el labial <span aria-hidden="true">↗</span><span class="sr-only"> en Mercado Libre (abre otra pestaña)</span></a>
+                  </li>
+                  <li>Perfume Peony P7 · El morado
+                    <span>También se puede conseguir en Sephora.</span>
+                    <img class="gift-photo" src="assets/regalos/dani-referencia-1.png" alt="Perfume Peony P7 de frasco morado" width="400" height="400" loading="lazy">
+                  </li>
+                  <li>Chanclas deportivas negras · Adidas Adilette Aqua
+                    <span>Modelo unisex con plantilla Cloudfoam. <strong>Talla 24.</strong></span>
+                    <a class="gift-link" href="https://www.mercadolibre.com.mx/sandalia-adidas-adilette-aqua-con-plantilla-cloudfoam-unisex/up/MLMU536456836?pdp_filters=item_id%3AMLM4970364664" target="_blank" rel="noopener noreferrer">Ver las chanclas <span aria-hidden="true">↗</span><span class="sr-only"> en Mercado Libre (abre otra pestaña)</span></a>
+                  </li>
+                  <li>Dulces Skwinkles<span>¡Para darle un toque dulce al regalo!</span></li>
+                </ul>
+                <div class="person-note"><p>Presupuesto del intercambio: <strong>$500 pesos</strong>.</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Presupuesto $500 MXN</footer>
+            </article>
+            <article class="person-card tone-yellow" id="persona-9" aria-labelledby="nombre-9">
+              <header class="person-header"><span class="avatar" aria-hidden="true">A</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-9">Andrea</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Me encantaría un detalle de Bath &amp; Body Works para consentirme. ¡Cualquiera de estas dos líneas me haría muy feliz!</p>
+                <h4>Mi lista de deseos</h4>
+                <ul class="wishlist">
+                  <li>Stress Relief · Eucalyptus Spearmint
+                    <span>La línea de <strong>eucalipto y hierbabuena</strong>, como la de la foto.</span>
+                    <img class="gift-photo" src="assets/regalos/andrea-eucalyptus-spearmint.webp" alt="Productos Bath &amp; Body Works Stress Relief Eucalyptus Spearmint en envases verdes" width="500" height="500" loading="lazy">
+                  </li>
+                  <li>Twisted Peppermint
+                    <span>O algo de esta <strong>línea navideña</strong> de Bath &amp; Body Works.</span>
+                    <img class="gift-photo" src="assets/regalos/andrea-twisted-peppermint.jpg" alt="Productos de la línea navideña Twisted Peppermint de Bath &amp; Body Works" width="1600" height="1235" loading="lazy">
+                  </li>
+                </ul>
+                <div class="person-note"><h4>Hay más opciones</h4><p>Las fotos muestran solo algunos productos de estas líneas. También hay gel de manos, jabón para manos y más; pueden preguntar en tienda por la línea y les mostrarán las opciones disponibles.</p></div>
+                <div class="person-note"><h4>Dónde encontrarlo</h4><p>Hay una tienda de <strong>Bath &amp; Body Works en La Isla Mérida</strong>; también puede ser de cualquier otro lugar donde lo encuentren. Un detalle de cualquiera de las dos líneas, dentro del presupuesto de <strong>$500 pesos</strong>.</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Presupuesto $500 MXN</footer>
+            </article>
+            <article class="person-card tone-pink" id="persona-10" aria-labelledby="nombre-10">
+              <header class="person-header"><span class="avatar" aria-hidden="true">N</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-10">Nora</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Me encantaría darle un toque rosa y brillante a mi celular y estrenar una bolsa bonita para mis salidas.</p>
+                <h4>Mi lista de deseos</h4>
+                <ul class="wishlist">
+                  <li>Funda rosa para Redmi Note 12 Pro 5G
+                    <span>De TPU suave, con <strong>espejo plegable y soporte</strong>, acabado brillante. Color <strong>Pink (rosa)</strong>.</span>
+                    <span>Precio de referencia: <strong>$179 pesos</strong>.</span>
+                    <img class="gift-photo" src="assets/regalos/nora-funda-redmi-note-12-pro-5g.jpg" alt="Funda rosa brillante con espejo y soporte plegable para Redmi Note 12 Pro 5G" width="781" height="1388" loading="lazy">
+                    <a class="gift-link" href="https://www.amazon.com.mx/dp/B0D9NDR6SN" target="_blank" rel="noopener noreferrer">Ver la funda en Amazon <span aria-hidden="true">↗</span><span class="sr-only"> (abre otra pestaña)</span></a>
+                  </li>
+                  <li>Bolsa tote para mujer · Roja
+                    <span><strong>Mi primera opción de bolsa.</strong> De gran capacidad, en piel sintética PU suave, con asas y correa bandolera para llevar al hombro o cruzada.</span>
+                    <img class="gift-photo" src="assets/regalos/Nora-Tote%20Bolsa%20para%20Mujeres.jpg" alt="Bolsa tote roja con asas y correa bandolera, primera opción de Nora" width="755" height="575" loading="lazy">
+                    <a class="gift-link" href="https://www.amazon.com.mx/dp/B081SHVRCY" target="_blank" rel="noopener noreferrer">Ver la bolsa roja en Amazon <span aria-hidden="true">↗</span><span class="sr-only"> (abre otra pestaña)</span></a>
+                  </li>
+                  <li>Bolso bandolera para mujer · Opción de reemplazo
+                    <span><strong>Solo si no hay la bolsa roja</strong>, esta es mi alternativa: el bolso de la foto en color café oscuro.</span>
+                    <img class="gift-photo" src="assets/regalos/nora-Bolso%20Bandolera%20para%20Mujer.jpg" alt="Bolso bandolera café oscuro, alternativa de Nora si no está disponible la bolsa roja" width="385" height="487" loading="lazy">
+                    <a class="gift-link" href="https://www.amazon.com.mx/dp/B0H3JDF4DT" target="_blank" rel="noopener noreferrer">Ver la bolsa de reemplazo en Amazon <span aria-hidden="true">↗</span><span class="sr-only"> (abre otra pestaña)</span></a>
+                  </li>
+                </ul>
+                <div class="person-note"><p>La segunda bolsa es un reemplazo de la primera, no una bolsa adicional. Presupuesto del intercambio: <strong>$500 pesos</strong>.</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Presupuesto $500 MXN</footer>
+            </article>
+            <article class="person-card" id="persona-11" aria-labelledby="nombre-11">
+              <header class="person-header"><span class="avatar" aria-hidden="true">P</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-11">Profe</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Amigo secreto, esta Navidad me gustaría estrenar una polo. Te dejo el modelo para que sea fácil encontrarla.</p>
+                <h4>Mi deseo esta Navidad</h4>
+                <ul class="wishlist">
+                  <li>Playera tipo polo para caballero K-Swiss PS006
+                    <span>Color <strong>negro</strong>, talla <strong>XL</strong>, con detalles azules en el cuello, las mangas y el logo, como en la referencia.</span>
+                    <img class="gift-photo" src="assets/regalos/profe-polo.webp" alt="Polo K-Swiss negra con detalles azules, referencia del Profe en talla XL" width="928" height="1152" loading="lazy">
+                    <a class="gift-link" href="https://www.mercadolibre.com.mx/playera-tipo-polo-caballero-kswiss-ps006/up/MLMU5583242843?attributes=COLOR%3ANegro%2CSIZE%3AMLMU5583242843&amp;pdp_filters=item_id%3AMLM6443782040&amp;applied_product_filters=MLMU5583239659&amp;picker=true&amp;quantity=1" target="_blank" rel="noopener noreferrer">Ver la polo en Mercado Libre <span aria-hidden="true">↗</span><span class="sr-only"> (abre otra pestaña)</span></a>
+                  </li>
+                </ul>
+                <div class="person-note"><p>Que sea <strong>negra y talla XL</strong>. Presupuesto del intercambio: <strong>$500 pesos</strong>.</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Presupuesto $500 MXN</footer>
+            </article>
+            <article class="person-card tone-pink" id="persona-12" aria-labelledby="nombre-12">
+              <header class="person-header"><span class="avatar" aria-hidden="true">J</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-12">Jime</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Amigo secreto, te dejo unas ideas para darle color a mi espacio y un poquito de apapacho a mi rutina.</p>
+                <h4>Mi lista de deseos</h4>
+                <ul class="wishlist">
+                  <li>Lámpara de The Cosmo Studio
+                    <span>La de pantalla redondeada y textura acanalada: <strong>parte superior verde olivo y base rosa, exactamente como en la foto</strong>.</span>
+                    <span>Precio de referencia: <strong>$480 pesos</strong>.</span>
+                    <img class="gift-photo" src="assets/regalos/lampara_cosmo.jpg" alt="Lámpara de The Cosmo Studio con pantalla verde olivo y base rosa, colores exactos solicitados por Jime" width="896" height="1120" loading="lazy">
+                    <a class="gift-link" href="https://www.instagram.com/p/DeKs4FamNBQ/?img_index=4" target="_blank" rel="noopener noreferrer">Ver la lámpara en Instagram <span aria-hidden="true">↗</span><span class="sr-only"> (abre otra pestaña)</span></a>
+                  </li>
+                  <li>Kit de diadema y accesorios para skincare
+                    <span>Como el de la referencia: diadema acolchada, muñequeras, ligas tipo scrunchie y pinza para el cabello.</span>
+                    <span>En <strong>rosa, azul claro o amarillo pastel</strong>. Se puede conseguir en <strong>Todomoda o H&amp;M</strong>.</span>
+                    <img class="gift-photo" src="assets/regalos/kit_skincare.webp" alt="Kit de skincare rosa con diadema, muñequeras, scrunchies y pinza para el cabello" width="500" height="500" loading="lazy">
+                  </li>
+                  <li>HAUS · Florero Anhelo de vidrio
+                    <span>Color <strong>beige</strong>, tamaño <strong>13 cm</strong>. Código: 1197856196.</span>
+                    <span>Precio en la referencia: <strong>$201.75 pesos</strong>.</span>
+                    <img class="gift-photo" src="assets/regalos/HAUS%20Florero%20Anhelo%20de%20vidrio.avif" alt="Florero HAUS Anhelo de vidrio beige de 13 cm" width="940" height="1215" loading="lazy">
+                    <a class="gift-link" href="https://www.liverpool.com.mx/tienda/pdp/florero-anhelo-de-vidrio/1197856196?skuId=1197856196" target="_blank" rel="noopener noreferrer">Ver florero beige en Liverpool <span aria-hidden="true">↗</span><span class="sr-only"> (abre otra pestaña)</span></a>
+                  </li>
+                  <li>HAUS · Florero de cerámica
+                    <span>Color <strong>amarillo</strong>, tamaño <strong>11 cm</strong>. Código: 1197856218.</span>
+                    <span>Precio en la referencia: <strong>$194.25 pesos</strong>.</span>
+                    <img class="gift-photo" src="assets/regalos/HAUS%20%20Florero%20de%20cer%C3%A1mica.avif" alt="Florero HAUS de cerámica amarillo de 11 cm" width="940" height="1215" loading="lazy">
+                    <a class="gift-link" href="https://www.liverpool.com.mx/tienda/pdp/florero-de-cermica/1197856218?skuId=1197856218" target="_blank" rel="noopener noreferrer">Ver florero amarillo en Liverpool <span aria-hidden="true">↗</span><span class="sr-only"> (abre otra pestaña)</span></a>
+                  </li>
+                  <li>Real Techniques · Set de brochas Face Base Set
+                    <span>El juego de <strong>4 brochas color naranja</strong>: 402, 256, 258 y 257. Código: 1058656077.</span>
+                    <span>Precio en la referencia: <strong>$479 pesos</strong>.</span>
+                    <img class="gift-photo" src="assets/regalos/Set%20de%20brochas%20Face%20Base%20Set.avif" alt="Set de cuatro brochas Real Techniques Face Base Set color naranja" width="940" height="1215" loading="lazy">
+                    <a class="gift-link" href="https://www.liverpool.com.mx/tienda/pdp/set-de-brochas/1058656077?skuId=1058656077" target="_blank" rel="noopener noreferrer">Ver brochas en Liverpool <span aria-hidden="true">↗</span><span class="sr-only"> (abre otra pestaña)</span></a>
+                  </li>
+                </ul>
+                <div class="person-note"><p>Estas son mis opciones de regalo, dentro del presupuesto de <strong>$500 pesos</strong>. Los precios de referencia pueden cambiar.</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Presupuesto $500 MXN</footer>
+            </article>
+            <article class="person-card" id="persona-13" aria-labelledby="nombre-13">
+              <header class="person-header"><span class="avatar" aria-hidden="true">A</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-13">Angel</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Amigo secreto, me gustaría un ajedrez para disfrutar cada partida. ¡Lo importante está en el peso de las piezas!</p>
+                <h4>Mi deseo esta Navidad</h4>
+                <ul class="wishlist">
+                  <li>Ajedrez con peso, tablero de vinil y mochila
+                    <span>Como el de la referencia. <strong>Puede ser otro modelo</strong>, siempre que tenga piezas profesionales con <strong>peso metálico en su interior</strong>, para que sean más pesadas y estables.</span>
+                    <span>Busco que <strong>el conjunto de piezas pese aproximadamente entre 900 g y 1 kg</strong>; ese peso es de las piezas, no del tablero y la mochila.</span>
+                    <img class="gift-photo" src="assets/regalos/angel-ajedrez.webp" alt="Ajedrez con piezas blancas y negras sobre tablero de vinil, referencia de Angel" width="1200" height="721" loading="lazy">
+                    <a class="gift-link" href="https://www.mercadolibre.com.mx/ajedrez--con-peso--tab-vinil-y--mochila/up/MLMU3899128969?pdp_filters=item_id%3AMLM5195015976" target="_blank" rel="noopener noreferrer">Ver el ajedrez de referencia <span aria-hidden="true">↗</span><span class="sr-only"> en Mercado Libre (abre otra pestaña)</span></a>
+                  </li>
+                </ul>
+                <div class="person-note"><h4>Yo pongo la diferencia</h4><p>El presupuesto del regalo sigue siendo de <strong>$500 pesos</strong>. Si cuesta más, <strong>yo cubro la diferencia</strong>.</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Regalo $500 MXN · Angel aporta la diferencia</footer>
+            </article>
+          </div>
+        </section>
+      </main>
+        <footer class="site-footer closing">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+          <p>Con mucho, mucho cariño.</p>
+        </footer>
+    </div>
+    <dialog class="letter-dialog" aria-labelledby="letter-name">
+      <div class="letter-sheet">
+        <header class="letter-toolbar">
+          <button class="close-letter" type="button" aria-label="Cerrar postal" autofocus>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+          </button>
+        </header>
+        <div class="letter-intro">
+          <p class="letter-salutation">Querido amigo secreto,</p>
+          <h2 id="letter-name"></h2>
+        </div>
+        <div class="letter-content"></div>
+        <footer class="letter-signature"><span>Con cariño,</span><p id="letter-signature-name"></p></footer>
+      </div>
+    </dialog>
+    <script src="postcards.js?v=4" defer></script>
+  </body>
+</html>
