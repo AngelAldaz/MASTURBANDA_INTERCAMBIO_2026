@@ -169,25 +169,45 @@ const context = canvas.getContext("2d");
 let flakes = [];
 let snowFrame;
 let previousTime = 0;
+let snowWidth = 0;
+let snowHeight = 0;
 function resizeSnow() {
   const dpr = Math.min(devicePixelRatio || 1, 2);
-  canvas.width = innerWidth * dpr;
-  canvas.height = innerHeight * dpr;
+  const bounds = canvas.getBoundingClientRect();
+  const width = bounds.width;
+  const height = bounds.height;
+  const pixelWidth = Math.round(width * dpr);
+  const pixelHeight = Math.round(height * dpr);
+  if (canvas.width === pixelWidth && canvas.height === pixelHeight &&
+      snowWidth === width && snowHeight === height) return;
+  canvas.width = pixelWidth;
+  canvas.height = pixelHeight;
   context?.setTransform(dpr, 0, 0, dpr, 0, 0);
-  flakes = Array.from({ length: innerWidth < 700 ? 40 : 85 }, () => ({
-    x: Math.random() * innerWidth, y: Math.random() * innerHeight,
-    radius: 1 + Math.random() * 2.4, speed: 18 + Math.random() * 32, phase: Math.random() * 6.28,
-  }));
+  // Conserva los copos al ocultarse la barra del navegador o girar el teléfono.
+  // Solo un cambio real de ancho redistribuye su posición horizontal.
+  if (snowWidth && snowWidth !== width) {
+    flakes.forEach(flake => { flake.x *= width / snowWidth; });
+  }
+  snowWidth = width;
+  snowHeight = height;
+  const count = width < 700 ? 40 : 85;
+  if (flakes.length > count) flakes.length = count;
+  while (flakes.length < count) {
+    flakes.push({
+      x: Math.random() * width, y: Math.random() * height,
+      radius: 1 + Math.random() * 2.4, speed: 18 + Math.random() * 32, phase: Math.random() * 6.28,
+    });
+  }
 }
 function drawSnow(time) {
   if (!context || document.hidden) return;
   const delta = Math.min((time - previousTime) / 1000 || .016, .04);
   previousTime = time;
-  context.clearRect(0, 0, innerWidth, innerHeight);
+  context.clearRect(0, 0, snowWidth, snowHeight);
   flakes.forEach(flake => {
     flake.y += flake.speed * delta * (reducedMotion.matches ? .55 : 1);
     flake.x += Math.sin(time / 1800 + flake.phase) * delta * 12;
-    if (flake.y > innerHeight + 5) { flake.y = -5; flake.x = Math.random() * innerWidth; }
+    if (flake.y > snowHeight + 5) { flake.y = -5; flake.x = Math.random() * snowWidth; }
     context.beginPath();
     context.arc(flake.x, flake.y, flake.radius, 0, Math.PI * 2);
     context.fillStyle = "rgba(255,248,225,.65)";
