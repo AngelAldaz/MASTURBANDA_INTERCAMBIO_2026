@@ -5,6 +5,9 @@ Fecha del traspaso: 7 de diciembre de 2026.
 ## Actualización de la versión de amigos — 7 de diciembre de 2026
 
 ### Estado posterior: primeras cartas
+- Corrección vigente: `Lista_de_regalos_Joseph_Claudia_Bubu (1).docx`. Diez JPG cuadrados sustituyen las nueve imágenes iniciales. Matcha tiene una imagen por alternativa; pijama de satén y manga corta. Se aclaran discrepancias de las fotos de Joseph: reloj verde en imagen pero pedido blanco; audífonos NC01H claros en imagen pero pedido NC02H negro si sigue en descuento.
+- Añadidas también Joseph, Claudia y Bubu desde `Lista_de_regalos_Joseph_Claudia_Bubu.docx`, con tres opciones por persona y nueve imágenes. Claudia tiene dos enlaces alternativos para el kit de matcha.
+- No mostrar precios por petición del usuario. Joseph: talla G, negro/gris/beige; audífonos solo si siguen en descuento. Claudia: pijama XL rosa oscuro. Bubu acepta maleta similar negra y cualquiera de Pura Pinche Fortaleza Cómics.
 - Andy y Jhose tienen cuatro opciones cada uno, con los enlaces cortos asignados por el usuario.
 - Nombres, características y ocho fotos incorporados desde `Productos_Jhose_y_Andy.docx`. Procedencia y limitaciones registradas en `assets/regalos/SOURCES.md`.
 - Las fotos ilustrativas están identificadas como tales; no se presentan como comprobaciones de los productos exactos.

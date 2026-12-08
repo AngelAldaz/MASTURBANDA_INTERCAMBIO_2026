@@ -1,5 +1,25 @@
 # Imágenes de referencia
 
+## Joseph, Claudia y Bubu — documento aportado el 7 de diciembre de 2026
+
+Fuente vigente: `Lista_de_regalos_Joseph_Claudia_Bubu (1).docx`, corrección entregada por el usuario desde Descargas. Sustituye las referencias del documento anterior.
+Imágenes extraídas de `word/media/` sin recortar ni modificar. Nombres, características y enlaces proceden del mismo documento; no se comprobó disponibilidad ni descuento actual.
+
+| Archivo local | Imagen en DOCX | Dimensiones | Referencia |
+| --- | --- | --- | --- |
+| `joseph-reloj-led.jpg` | image1.jpg | 740 × 740 | Foto con luz verde; se aclara que solicita luz blanca, día, temperatura y humedad |
+| `joseph-playeras.jpg` | image2.jpg | 740 × 740 | Playera sin mangas; talla G, negro, gris y beige según texto |
+| `joseph-audifonos-havit.jpg` | image3.jpg | 740 × 740 | Foto principal NC01H claros; se aclara que solicita variante NC02H negra solo si sigue en descuento |
+| `claudia-cosmetiquera.jpg` | image4.jpg | 740 × 740 | Foto de referencia: Cloe Macari chica, azul, cierre sencillo |
+| `claudia-pijama.jpg` | image5.jpg | 740 × 740 | Pijama de satén, manga corta, XL, rosa oscuro |
+| `claudia-matcha.jpg` | image6.jpg | 740 × 740 | Juego de preparación de matcha, opción 1 |
+| `claudia-matcha-opcion-2.jpg` | image7.jpg | 740 × 740 | Juego de preparación de matcha, opción 2; alternativa al anterior |
+| `bubu-maleta.jpg` | image8.jpg | 740 × 740 | Maleta negra, acepta similar |
+| `bubu-estuche-cartas.jpg` | image9.jpg | 740 × 740 | Estuche convertible |
+| `bubu-ceniza.jpg` | image10.jpg | 740 × 740 | Portada del cómic Ceniza; también acepta cualquiera de Pura Pinche Fortaleza Cómics |
+
+Los enlaces exactos están en las cartas de `index.html`. No se añaden precios. Las imágenes se tomaron del documento corregido, no de una verificación independiente en las tiendas. Los tres PNG de Joseph del documento anterior quedan archivados sin referencias en el HTML.
+
 ## Andy y Jhose — documento aportado el 7 de diciembre de 2026
 
 Fuente: `Productos_Jhose_y_Andy.docx`, entregado por el usuario desde Descargas.
