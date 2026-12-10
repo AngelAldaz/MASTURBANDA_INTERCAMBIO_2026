@@ -1,5 +1,34 @@
 # Imágenes de referencia
 
+## Natalia, Jimenita y Angelito — 10 de diciembre de 2026
+
+Fuente: `Lista_de_regalos_Natalia_Jimenita_Angelito_final.docx`, aportado por el usuario desde Descargas.
+Diecinueve imágenes extraídas de `word/media/`, sin recortar ni modificar. Nombres, preferencias y enlaces transcritos del documento. Sin precios ni comprobación de disponibilidad.
+
+| Archivo local | Imagen en DOCX | Dimensiones | Referencia |
+| --- | --- | --- | --- |
+| `natalia-skincare-rosas.jpg` | image1.jpg | 1200 × 1200 | Travel kit de rosas y ácido hialurónico |
+| `natalia-colchon-bestway.jpg` | image2.jpg | 909 × 500 | Bestway individual azul, 185 × 76 × 22 cm |
+| `natalia-calendario-adviento.jpg` | image3.jpg | 1200 × 1200 | Calendario de belleza y cuidado personal, 24 piezas |
+| `jimenita-funda-1.jpeg` | image4.jpeg | 896 × 1280 | Idea de diseño, no modelo de teléfono |
+| `jimenita-funda-2.jpeg` | image5.jpeg | 1006 × 1280 | Idea de diseño, no modelo de teléfono |
+| `jimenita-funda-3.jpeg` | image6.jpeg | 1061 × 1280 | Idea de diseño, no modelo de teléfono |
+| `jimenita-funda-4.jpeg` | image7.jpeg | 1061 × 1280 | Idea de diseño, no modelo de teléfono |
+| `jimenita-bath-body-works.jpeg` | image8.jpeg | 800 × 1000 | Producto ilustrativo; aroma de la foto no solicitado |
+| `jimenita-antifaz.jpeg` | image9.jpeg | 1206 × 884 | Ejemplo; modelo y color libres |
+| `jimenita-agenda-1.jpeg` | image10.jpeg | 1066 × 1600 | Estilo ilustrativo; foto dice 2026, se solicita 2027 |
+| `jimenita-agenda-2.jpeg` | image11.jpeg | 1206 × 963 | Estilo ilustrativo de agenda |
+| `angelito-funda-1.jpg` | image12.jpg | 2000 × 2000 | Ejemplo ilustrativo; compatibilidad requerida: iPhone 17 Pro |
+| `angelito-funda-2.jpg` | image13.jpg | 1000 × 1000 | Ejemplo ilustrativo; MagSafe deseable |
+| `angelito-dobble.jpg` | image14.jpg | 1024 × 559 | Juego de ejemplo |
+| `angelito-taco-gato.jpg` | image15.jpg | 500 × 500 | Juego de ejemplo |
+| `angelito-palillos.jpg` | image16.jpg | 1001 × 1001 | Ejemplo de palillos lavables |
+| `angelito-rebelion-granja.jpg` | image17.jpg | 795 × 1200 | Portada de referencia; acepta otro libro |
+| `angelito-rompecabezas.jpg` | image18.jpg | 1500 × 1500 | Ejemplo de 1000 piezas; no fija modelo ni cantidad exacta |
+| `angelito-antifaz.jpg` | image19.jpg | 794 × 794 | Antifaz negro ilustrativo |
+
+Natalia tiene los tres enlaces de Mercado Libre del documento en `index.html`. Jimenita y Angelito no aportaron enlaces de compra: no se inventaron. Corrección del usuario posterior al documento: Jimenita prioriza funda de **iPhone 17**, no iPhone 7; aromas frescos sin vainilla/manzana/canela/dulces. Angelito excluye Virus y UNO No Mercy.
+
 ## Joseph, Claudia y Bubu — documento aportado el 7 de diciembre de 2026
 
 Fuente vigente: `Lista_de_regalos_Joseph_Claudia_Bubu (1).docx`, corrección entregada por el usuario desde Descargas. Sustituye las referencias del documento anterior.

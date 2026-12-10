@@ -5,6 +5,8 @@ Fecha del traspaso: 7 de diciembre de 2026.
 ## Actualización de la versión de amigos — 7 de diciembre de 2026
 
 ### Estado posterior: primeras cartas
+- Nombres visibles corregidos por el usuario: **Clau** (antes Claudia) y **Nat** (antes Natalia). Los identificadores y archivos mantienen sus nombres originales.
+- 10 de diciembre: incorporadas Natalia, Jimenita y Angelito desde `Lista_de_regalos_Natalia_Jimenita_Angelito_final.docx`, con 19 imágenes. Natalia: tres productos con enlaces; Jimenita: cuatro ideas, prioridad funda **iPhone 17** (corrección del usuario al documento, que decía iPhone 7), aromas frescos y agenda 2027; Angelito: seis ideas, funda iPhone 17 Pro y exclusiones Virus/UNO No Mercy. Estos dos últimos no tienen enlaces. Sin precios; aviso de cartitas pendientes conservado.
 - Corrección vigente: `Lista_de_regalos_Joseph_Claudia_Bubu (1).docx`. Diez JPG cuadrados sustituyen las nueve imágenes iniciales. Matcha tiene una imagen por alternativa; pijama de satén y manga corta. Se aclaran discrepancias de las fotos de Joseph: reloj verde en imagen pero pedido blanco; audífonos NC01H claros en imagen pero pedido NC02H negro si sigue en descuento.
 - Añadidas también Joseph, Claudia y Bubu desde `Lista_de_regalos_Joseph_Claudia_Bubu.docx`, con tres opciones por persona y nueve imágenes. Claudia tiene dos enlaces alternativos para el kit de matcha.
 - No mostrar precios por petición del usuario. Joseph: talla G, negro/gris/beige; audífonos solo si siguen en descuento. Claudia: pijama XL rosa oscuro. Bubu acepta maleta similar negra y cualquiera de Pura Pinche Fortaleza Cómics.
