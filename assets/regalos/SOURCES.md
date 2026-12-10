@@ -15,7 +15,7 @@ Diecinueve imágenes extraídas de `word/media/`, sin recortar ni modificar. Nom
 | `jimenita-funda-3.jpeg` | image6.jpeg | 1061 × 1280 | Idea de diseño, no modelo de teléfono |
 | `jimenita-funda-4.jpeg` | image7.jpeg | 1061 × 1280 | Idea de diseño, no modelo de teléfono |
 | `jimenita-bath-body-works.jpeg` | image8.jpeg | 800 × 1000 | Producto ilustrativo; aroma de la foto no solicitado |
-| `jimenita-antifaz.jpeg` | image9.jpeg | 1206 × 884 | Ejemplo; modelo y color libres |
+| `jimenita-antifaz.jpeg` | image9.jpeg | 1206 × 884 | Corrección del usuario: debe ser igual al de la foto, no modelo a elegir |
 | `jimenita-agenda-1.jpeg` | image10.jpeg | 1066 × 1600 | Estilo ilustrativo; foto dice 2026, se solicita 2027 |
 | `jimenita-agenda-2.jpeg` | image11.jpeg | 1206 × 963 | Estilo ilustrativo de agenda |
 | `angelito-funda-1.jpg` | image12.jpg | 2000 × 2000 | Ejemplo ilustrativo; compatibilidad requerida: iPhone 17 Pro |
