@@ -1,5 +1,20 @@
 # Imágenes de referencia
 
+## Pedrito — 14 de diciembre de 2026
+
+Fuente: `Barriles_de_cerveza.docx`, aportado por el usuario desde Descargas.
+Cuatro JPG extraídos de `word/media/` sin modificar ni recortar. Texto y enlace de compra proceden del documento. Se omiten precios según la instrucción vigente del sitio. No se verificó disponibilidad en Chedraui ni en otras tiendas.
+
+| Archivo local | Imagen en DOCX | Dimensiones | Fuente de la foto indicada en el documento |
+| --- | --- | --- | --- |
+| `pedrito-barril-denninghoffs.jpg` | image1.jpg | 520 × 540 | [Soriana: Denninghoff’s Premium Weizen 5 L](https://www.soriana.com/cerveza-clara-denninghoffs-premium-weizen-barril-5-l/11719130.html) |
+| `pedrito-barril-hofjager.jpg` | image2.jpg | 520 × 540 | [Soriana: Hofjäger Weizenbier 5 L](https://www.soriana.com/cerveza-clara-hofjager-weizenbier-barril-5-l/11719132.html) |
+| `pedrito-barril-royal-dutch.jpg` | image3.jpg | 520 × 540 | [Auchan: Royal Dutch Premium Lager 5 L](https://www.auchan.ro/bere-blonda-royal-dutch-keg-5-l/p) |
+| `pedrito-lamparas-solares.jpg` | image4.jpg | 383 × 313 | [Sanborns: dos lámparas solares de camping](https://www.sanborns.com.mx/producto/993445/2lampara-camping-luz-solar-linterna-potente-lucesiluminacion) |
+
+Pide revisar en Chedraui barriles alemanes o belgas de 5 L. El documento también incluye un ejemplo neerlandés (Royal Dutch), identificado como tal en la carta. Las fotos no prueban disponibilidad en Chedraui.
+Segunda opción: dos lámparas SOLIQILIN blancas, solares/USB-C, cinco modos, hasta seis horas y gancho; el enlace de compra de Mercado Libre está en `index.html`, distinto de la fuente de la foto.
+
 ## Natalia, Jimenita y Angelito — 10 de diciembre de 2026
 
 Fuente: `Lista_de_regalos_Natalia_Jimenita_Angelito_final.docx`, aportado por el usuario desde Descargas.

@@ -5,6 +5,8 @@ Fecha del traspaso: 7 de diciembre de 2026.
 ## Actualización de la versión de amigos — 7 de diciembre de 2026
 
 ### Estado posterior: primeras cartas
+- 14 de diciembre: el usuario confirma que **ya están todos**. El aviso de pendientes se sustituye por «Mucho pinche alboroto. ¡Pero ya están todas!».
+- 14 de diciembre: añadido **Pedrito** desde `Barriles_de_cerveza.docx`. Dos opciones sin precios: revisar barriles alemanes/belgas de 5 L en Chedraui (tres fotos de ejemplos, incluida una referencia neerlandesa) o paquete de dos lámparas solares SOLIQILIN blancas con enlace de Mercado Libre. Cuatro fotos y fuentes documentadas.
 - Corrección de Jimenita: el antifaz debe ser **igual al de la foto**, no un modelo a elegir.
 - Nombres visibles corregidos por el usuario: **Clau** (antes Claudia) y **Nat** (antes Natalia). Los identificadores y archivos mantienen sus nombres originales.
 - 10 de diciembre: incorporadas Natalia, Jimenita y Angelito desde `Lista_de_regalos_Natalia_Jimenita_Angelito_final.docx`, con 19 imágenes. Natalia: tres productos con enlaces; Jimenita: cuatro ideas, prioridad funda **iPhone 17** (corrección del usuario al documento, que decía iPhone 7), aromas frescos y agenda 2027; Angelito: seis ideas, funda iPhone 17 Pro y exclusiones Virus/UNO No Mercy. Estos dos últimos no tienen enlaces. Sin precios; aviso de cartitas pendientes conservado.
